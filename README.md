@@ -32,3 +32,75 @@ PasswordGuard es una herramienta desarrollada en Python que permite analizar la 
 
 ## 🧪 Ejemplo de uso
 
+---
+
+## 🛠 Instalación
+
+1. Clonar el repositorio:
+
+
+2. Ingresar a la carpeta:
+
+
+3. (Opcional) Crear entorno virtual:
+
+
+4. Instalar dependencias:
+
+
+5. Ejecutar:
+
+
+---
+
+## 📁 Estructura del proyecto
+
+
+---
+
+## 📝 Buenas prácticas implementadas (OWASP)
+
+Este proyecto incorpora lineamientos básicos del estándar **OWASP ASVS**:
+
+### ✔ Control de contraseñas
+- Rechazo de patrones conocidos (`1234`, `admin`, `password`)  
+- Recomendación de longitud mínima de 12 caracteres  
+- Incentivo a usar símbolos, números, mayúsculas y minúsculas  
+
+### ✔ Recomendaciones para usuarios
+- Evitar contraseñas repetidas  
+- Evitar información personal  
+- Uso de gestores de contraseñas  
+- Actualización periódica  
+
+### ✔ Preparado para integración futura:
+- API HaveIBeenPwned (HIBP)  
+- Hashing utilizando SHA-256  
+- Verificador de políticas empresariales NIST o ISO 27001  
+
+---
+
+## 🖼 Capturas (opcional)
+
+Puedes agregar imágenes aquí:
+
+
+---
+
+## 🧑‍💻 Autor
+
+**Cristian David Gómez Arcila**  
+📧 cristian.dgarcila@gmail.com  
+📧 servitec.cristiand@gmail.com  
+💼 GitHub: https://github.com/CristianDGomez  
+
+---
+
+## 📄 Licencia
+
+Este proyecto está bajo la licencia MIT.  
+Eres libre de modificarlo, usarlo y distribuirlo con fines educativos o profesionales.
+
+---
+
+
